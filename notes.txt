@@ -1,0 +1,1 @@
+A commit records changes made to files in a Git repository at a specific point in time.
